@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,330 · **Forks**: 508 · **Open issues**: 398 · **Contributors**: 3
+- **Stars**: 5,332 · **Forks**: 508 · **Open issues**: 398 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 11 | 3 | 4 |
-| last60d | 2026-09-29 | 0 | 0 | 0 | 17 | 4 | 5 |
-| 90d | 2026-08-30 | 0 | 0 | 0 | 19 | 7 | 5 |
-| last180d | 2026-06-01 | 0 | 0 | 0 | 33 | 13 | 5 |
-| 360d | 2025-12-03 | 0 | 1 | 1 | 77 | 14 | 26 |
-| last720d | 2024-12-08 | 0 | 1 | 1 | 132 | 15 | 63 |
+| 30d | 2026-10-30 | 0 | 0 | 0 | 9 | 3 | 4 |
+| last60d | 2026-09-30 | 0 | 0 | 0 | 17 | 4 | 5 |
+| 90d | 2026-08-31 | 0 | 0 | 0 | 18 | 7 | 5 |
+| last180d | 2026-06-02 | 0 | 0 | 0 | 33 | 13 | 5 |
+| 360d | 2025-12-04 | 0 | 1 | 1 | 77 | 14 | 26 |
+| last720d | 2024-12-09 | 0 | 1 | 1 | 132 | 15 | 63 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for exiftool lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T05:33:08Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T04:39:49Z._
