@@ -1,25 +1,18 @@
-- repo: parabola
-  subrepo: extra
-  srcname: perl-image-exiftool
-  binname: perl-image-exiftool
-  visiblename: perl-image-exiftool
+- repo: raspbian_testing
+  subrepo: main
+  srcname: libimage-exiftool-perl
+  binnames:
+    - libimage-exiftool-perl
+  visiblename: libimage-exiftool-perl
   version: "13.55"
-  origversion: 13.55-1
+  origversion: 13.55+dfsg-1
   status: outdated
-  summary: Read and write EXIF information
-  licenses:
-    - Artistic-1.0-Perl OR GPL-3.0-or-later
-- repo: openindiana
-  subrepo: hipster
-  srcname: Image-ExifTool
-  binname: library/perl-5/image-exiftool-538
-  visiblename: Image-ExifTool
-  version: "13.55"
-  origversion: null
-  status: outdated
-  summary: Read and write meta information
+  maintainers:
+    - pkg-perl-maintainers@lists.alioth.debian.org
+    - gregoa@debian.org
+    - mariwan@ifi.uio.no
   categories:
-    - Development/Perl
+    - perl
 - repo: alpine_3_23
   subrepo: community
   srcname: perl-image-exiftool
@@ -111,6 +104,17 @@
     - ncopa@alpinelinux.org
   licenses:
     - Artistic-1.0-Perl GPL-1.0-or-later
+- repo: parabola
+  subrepo: extra
+  srcname: perl-image-exiftool
+  binname: perl-image-exiftool
+  visiblename: perl-image-exiftool
+  version: "13.55"
+  origversion: 13.55-1
+  status: outdated
+  summary: Read and write EXIF information
+  licenses:
+    - Artistic-1.0-Perl OR GPL-3.0-or-later
 - repo: alpine_edge
   subrepo: community
   srcname: perl-image-exiftool
@@ -325,17 +329,21 @@
     - mariwan@ifi.uio.no
   categories:
     - perl
-- repo: openindiana
-  subrepo: hipster
-  srcname: Image-ExifTool
-  binname: library/perl-5/image-exiftool-540
-  visiblename: Image-ExifTool
-  version: "13.55"
+- repo: nix_stable_25_11
+  srcname: perl538Packages.ImageExifTool
+  visiblename: perl5.38.2-Image-ExifTool
+  version: "13.59"
   origversion: null
   status: outdated
-  summary: Read and write meta information
+  summary: Tool to read, write and edit EXIF meta information
+  maintainers:
+    - kiloreux@gmail.com
+    - anthony@roussel.dev
+  licenses:
+    - GPL-1.0-or-later
+    - Artistic-2.0
   categories:
-    - Development/Perl
+    - perl538Packages
 - repo: exherbo
   subrepo: perl
   srcname: media-libs/ExifTool
@@ -456,6 +464,15 @@
     - devnull@apt322.org
   categories:
     - graphics
+- repo: nix_unstable
+  srcname: exiftool
+  visiblename: Image-ExifTool
+  version: "13.60"
+  origversion: null
+  status: outdated
+  summary: Tool to read, write and edit EXIF meta information
+  maintainers:
+    - anthony@roussel.dev
 - repo: gnuguix
   srcname: perl-image-exiftool
   binname: perl-image-exiftool
@@ -526,7 +543,7 @@
 - repo: openindiana
   subrepo: hipster
   srcname: Image-ExifTool
-  binname: library/perl-5/image-exiftool-542
+  binname: library/perl-5/image-exiftool-538
   visiblename: Image-ExifTool
   version: "13.55"
   origversion: null
@@ -566,18 +583,6 @@
     - GPL
   categories:
     - perl
-- repo: nix_stable_26_05
-  srcname: exiftool
-  visiblename: Image-ExifTool
-  version: "13.59"
-  origversion: null
-  status: outdated
-  summary: Tool to read, write and edit EXIF meta information
-  maintainers:
-    - anthony@roussel.dev
-  licenses:
-    - GPL-1.0-or-later
-    - Artistic-2.0
 - repo: macports
   srcname: perl/p5-image-exiftool
   binname: p5.30-image-exiftool
@@ -688,21 +693,6 @@
   licenses:
     - Artistic-1.0-Perl OR GPL-3.0-or-later
 - repo: nix_stable_25_11
-  srcname: perl538Packages.ImageExifTool
-  visiblename: perl5.38.2-Image-ExifTool
-  version: "13.59"
-  origversion: null
-  status: outdated
-  summary: Tool to read, write and edit EXIF meta information
-  maintainers:
-    - kiloreux@gmail.com
-    - anthony@roussel.dev
-  licenses:
-    - GPL-1.0-or-later
-    - Artistic-2.0
-  categories:
-    - perl538Packages
-- repo: nix_stable_25_11
   srcname: exiftool
   visiblename: perl5.40.0-Image-ExifTool
   version: "13.59"
@@ -715,6 +705,17 @@
   licenses:
     - GPL-1.0-or-later
     - Artistic-2.0
+- repo: openindiana
+  subrepo: hipster
+  srcname: Image-ExifTool
+  binname: library/perl-5/image-exiftool
+  visiblename: Image-ExifTool
+  version: "13.55"
+  origversion: null
+  status: outdated
+  summary: Read and write meta information
+  categories:
+    - Development/Perl
 - repo: nix_stable_26_05
   srcname: perl5Packages.ImageExifTool
   visiblename: Image-ExifTool
@@ -743,15 +744,18 @@
     - Artistic-2.0
   categories:
     - perlPackages
-- repo: nix_unstable
+- repo: nix_stable_26_05
   srcname: exiftool
   visiblename: Image-ExifTool
-  version: "13.60"
+  version: "13.59"
   origversion: null
   status: outdated
   summary: Tool to read, write and edit EXIF meta information
   maintainers:
     - anthony@roussel.dev
+  licenses:
+    - GPL-1.0-or-later
+    - Artistic-2.0
 - repo: nix_unstable
   srcname: perl5Packages.ImageExifTool
   visiblename: Image-ExifTool
@@ -789,7 +793,18 @@
 - repo: openindiana
   subrepo: hipster
   srcname: Image-ExifTool
-  binname: library/perl-5/image-exiftool
+  binname: library/perl-5/image-exiftool-540
+  visiblename: Image-ExifTool
+  version: "13.55"
+  origversion: null
+  status: outdated
+  summary: Read and write meta information
+  categories:
+    - Development/Perl
+- repo: openindiana
+  subrepo: hipster
+  srcname: Image-ExifTool
+  binname: library/perl-5/image-exiftool-542
   visiblename: Image-ExifTool
   version: "13.55"
   origversion: null
@@ -913,21 +928,6 @@
   version: "13.55"
   origversion: 13.55-1
   status: outdated
-- repo: raspbian_testing
-  subrepo: main
-  srcname: libimage-exiftool-perl
-  binnames:
-    - libimage-exiftool-perl
-  visiblename: libimage-exiftool-perl
-  version: "13.55"
-  origversion: 13.55+dfsg-1
-  status: outdated
-  maintainers:
-    - pkg-perl-maintainers@lists.alioth.debian.org
-    - gregoa@debian.org
-    - mariwan@ifi.uio.no
-  categories:
-    - perl
 - repo: ravenports
   srcname: perl-Image-ExifTool
   binname: perl-Image-ExifTool
@@ -1098,6 +1098,66 @@
   licenses:
     - Artistic License
     - GNU General Public License, version 1.0 or later
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: libimage-exiftool-perl
+  binnames:
+    - libimage-exiftool-perl
+  visiblename: libimage-exiftool-perl
+  version: "12.57"
+  origversion: 12.57+dfsg-1
+  status: outdated
+  maintainers:
+    - pkg-perl-maintainers@lists.alioth.debian.org
+    - gregoa@debian.org
+    - mariwan@ifi.uio.no
+  categories:
+    - perl
+  vulnerable: true
+- repo: raspbian_stable
+  subrepo: main
+  srcname: libimage-exiftool-perl
+  binnames:
+    - libimage-exiftool-perl
+  visiblename: libimage-exiftool-perl
+  version: "13.25"
+  origversion: 13.25+dfsg-1
+  status: outdated
+  maintainers:
+    - pkg-perl-maintainers@lists.alioth.debian.org
+    - gregoa@debian.org
+    - mariwan@ifi.uio.no
+  categories:
+    - perl
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: community
+  srcname: perl-image-exiftool
+  binname: exiftool
+  visiblename: exiftool
+  version: "12.60"
+  origversion: 12.60-r0
+  status: outdated
+  summary: Tool for editing exif metadata in files
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Artistic-1.0-Perl GPL-1.0-or-later
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: community
+  srcname: perl-image-exiftool
+  binname: perl-image-exiftool
+  visiblename: perl-image-exiftool
+  version: "12.60"
+  origversion: 12.60-r0
+  status: outdated
+  summary: Perl module for editing exif metadata in files
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Artistic-1.0-Perl GPL-1.0-or-later
+  vulnerable: true
 - repo: apertis_v2026
   subrepo: v2026/development
   srcname: libimage-exiftool-perl
@@ -1115,34 +1175,6 @@
 - repo: alpine_3_18
   subrepo: community
   srcname: perl-image-exiftool
-  binname: perl-image-exiftool
-  visiblename: perl-image-exiftool
-  version: "12.60"
-  origversion: 12.60-r0
-  status: outdated
-  summary: Perl module for editing exif metadata in files
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Artistic-1.0-Perl GPL-1.0-or-later
-  vulnerable: true
-- repo: apertis_v2027
-  subrepo: v2027dev1/development
-  srcname: libimage-exiftool-perl
-  binnames:
-    - libimage-exiftool-perl
-  visiblename: libimage-exiftool-perl
-  version: "13.25"
-  origversion: 13.25+dfsg-1+apertis0
-  status: outdated
-  maintainers:
-    - pkg-perl-maintainers@lists.alioth.debian.org
-    - gregoa@debian.org
-    - mariwan@ifi.uio.no
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: community
-  srcname: perl-image-exiftool
   binname: perl-image-exiftool-doc
   visiblename: perl-image-exiftool-doc
   version: "12.60"
@@ -1154,20 +1186,6 @@
   licenses:
     - Artistic-1.0-Perl GPL-1.0-or-later
   vulnerable: true
-- repo: alpine_3_18
-  subrepo: community
-  srcname: perl-image-exiftool
-  binname: exiftool
-  visiblename: exiftool
-  version: "12.60"
-  origversion: 12.60-r0
-  status: outdated
-  summary: Tool for editing exif metadata in files
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Artistic-1.0-Perl GPL-1.0-or-later
-  vulnerable: true
 - repo: alpine_3_19
   subrepo: community
   srcname: perl-image-exiftool
@@ -1195,6 +1213,20 @@
     - ncopa@alpinelinux.org
   licenses:
     - Artistic-1.0-Perl GPL-1.0-or-later
+  vulnerable: true
+- repo: gentoo
+  srcname: media-libs/exiftool
+  visiblename: media-libs/exiftool
+  version: "13.30"
+  origversion: null
+  status: outdated
+  summary: Read and write meta information in image, audio and video files
+  maintainers:
+    - perl@gentoo.org
+  licenses:
+    - '|| ( Artistic GPL-1+ )'
+  categories:
+    - media-libs
   vulnerable: true
 - repo: alpine_3_19
   subrepo: community
@@ -1255,82 +1287,40 @@
 - repo: alpine_3_21
   subrepo: community
   srcname: perl-image-exiftool
+  binname: perl-image-exiftool
+  visiblename: perl-image-exiftool
+  version: "13.03"
+  origversion: 13.03-r0
+  status: outdated
+  summary: Perl module for editing exif metadata in files
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Artistic-1.0-Perl GPL-1.0-or-later
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: community
+  srcname: perl-image-exiftool
+  binname: perl-image-exiftool-doc
+  visiblename: perl-image-exiftool-doc
+  version: "13.03"
+  origversion: 13.03-r0
+  status: outdated
+  summary: Perl module for editing exif metadata in files (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Artistic-1.0-Perl GPL-1.0-or-later
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: community
+  srcname: perl-image-exiftool
   binname: exiftool
   visiblename: exiftool
   version: "13.03"
   origversion: 13.03-r0
   status: outdated
   summary: Tool for editing exif metadata in files
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Artistic-1.0-Perl GPL-1.0-or-later
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: perl-image-exiftool
-  binname: perl-image-exiftool
-  visiblename: perl-image-exiftool
-  version: "13.03"
-  origversion: 13.03-r0
-  status: outdated
-  summary: Perl module for editing exif metadata in files
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Artistic-1.0-Perl GPL-1.0-or-later
-  vulnerable: true
-- repo: apertis_v2024
-  subrepo: v2024/development
-  srcname: libimage-exiftool-perl
-  binnames:
-    - libimage-exiftool-perl
-  visiblename: libimage-exiftool-perl
-  version: "12.57"
-  origversion: 12.57+dfsg-1+apertis0
-  status: outdated
-  maintainers:
-    - pkg-perl-maintainers@lists.alioth.debian.org
-    - gregoa@debian.org
-    - mariwan@ifi.uio.no
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: perl-image-exiftool
-  binname: perl-image-exiftool-doc
-  visiblename: perl-image-exiftool-doc
-  version: "13.03"
-  origversion: 13.03-r0
-  status: outdated
-  summary: Perl module for editing exif metadata in files (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Artistic-1.0-Perl GPL-1.0-or-later
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: community
-  srcname: perl-image-exiftool
-  binname: perl-image-exiftool
-  visiblename: perl-image-exiftool
-  version: "13.30"
-  origversion: 13.30-r0
-  status: outdated
-  summary: Perl module for editing exif metadata in files
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Artistic-1.0-Perl GPL-1.0-or-later
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: community
-  srcname: perl-image-exiftool
-  binname: perl-image-exiftool-doc
-  visiblename: perl-image-exiftool-doc
-  version: "13.30"
-  origversion: 13.30-r0
-  status: outdated
-  summary: Perl module for editing exif metadata in files (documentation)
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
@@ -1350,19 +1340,33 @@
   licenses:
     - Artistic-1.0-Perl GPL-1.0-or-later
   vulnerable: true
-- repo: apertis_v2025
-  subrepo: v2025/development
-  srcname: libimage-exiftool-perl
-  binnames:
-    - libimage-exiftool-perl
-  visiblename: libimage-exiftool-perl
-  version: "12.57"
-  origversion: 12.57+dfsg-1+apertis0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: perl-image-exiftool
+  binname: perl-image-exiftool
+  visiblename: perl-image-exiftool
+  version: "13.30"
+  origversion: 13.30-r0
   status: outdated
+  summary: Perl module for editing exif metadata in files
   maintainers:
-    - pkg-perl-maintainers@lists.alioth.debian.org
-    - gregoa@debian.org
-    - mariwan@ifi.uio.no
+    - ncopa@alpinelinux.org
+  licenses:
+    - Artistic-1.0-Perl GPL-1.0-or-later
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: community
+  srcname: perl-image-exiftool
+  binname: perl-image-exiftool-doc
+  visiblename: perl-image-exiftool-doc
+  version: "13.30"
+  origversion: 13.30-r0
+  status: outdated
+  summary: Perl module for editing exif metadata in files (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Artistic-1.0-Perl GPL-1.0-or-later
   vulnerable: true
 - repo: alt_p11
   srcname: perl-Image-ExifTool
@@ -1414,6 +1418,48 @@
   visiblename: libimage-exiftool-perl
   version: "12.16"
   origversion: 12.16+dfsg-2+apertis0
+  status: outdated
+  maintainers:
+    - pkg-perl-maintainers@lists.alioth.debian.org
+    - gregoa@debian.org
+    - mariwan@ifi.uio.no
+  vulnerable: true
+- repo: apertis_v2024
+  subrepo: v2024/development
+  srcname: libimage-exiftool-perl
+  binnames:
+    - libimage-exiftool-perl
+  visiblename: libimage-exiftool-perl
+  version: "12.57"
+  origversion: 12.57+dfsg-1+apertis0
+  status: outdated
+  maintainers:
+    - pkg-perl-maintainers@lists.alioth.debian.org
+    - gregoa@debian.org
+    - mariwan@ifi.uio.no
+  vulnerable: true
+- repo: apertis_v2025
+  subrepo: v2025/development
+  srcname: libimage-exiftool-perl
+  binnames:
+    - libimage-exiftool-perl
+  visiblename: libimage-exiftool-perl
+  version: "12.57"
+  origversion: 12.57+dfsg-1+apertis0
+  status: outdated
+  maintainers:
+    - pkg-perl-maintainers@lists.alioth.debian.org
+    - gregoa@debian.org
+    - mariwan@ifi.uio.no
+  vulnerable: true
+- repo: apertis_v2027
+  subrepo: v2027dev1/development
+  srcname: libimage-exiftool-perl
+  binnames:
+    - libimage-exiftool-perl
+  visiblename: libimage-exiftool-perl
+  version: "13.25"
+  origversion: 13.25+dfsg-1+apertis0
   status: outdated
   maintainers:
     - pkg-perl-maintainers@lists.alioth.debian.org
@@ -1701,36 +1747,6 @@
 - repo: gentoo
   srcname: media-libs/exiftool
   visiblename: media-libs/exiftool
-  version: "13.30"
-  origversion: null
-  status: outdated
-  summary: Read and write meta information in image, audio and video files
-  maintainers:
-    - perl@gentoo.org
-  licenses:
-    - '|| ( Artistic GPL-1+ )'
-  categories:
-    - media-libs
-  vulnerable: true
-- repo: pardus_21
-  subrepo: main
-  srcname: libimage-exiftool-perl
-  binnames:
-    - libimage-exiftool-perl
-  visiblename: libimage-exiftool-perl
-  version: "12.16"
-  origversion: 12.16+dfsg-2
-  status: outdated
-  maintainers:
-    - pkg-perl-maintainers@lists.alioth.debian.org
-    - gregoa@debian.org
-    - mariwan@ifi.uio.no
-  categories:
-    - perl
-  vulnerable: true
-- repo: gentoo
-  srcname: media-libs/exiftool
-  visiblename: media-libs/exiftool
   version: "12.76"
   origversion: null
   status: legacy
@@ -1826,19 +1842,33 @@
   categories:
     - media-libs
   vulnerable: true
-- repo: openkylin_1_0
-  subrepo: yangtze/main
-  srcname: libimage-exiftool-perl
+- repo: openeuler_25_03
+  srcname: perl-Image-ExifTool
   binnames:
-    - libimage-exiftool-perl
-  visiblename: libimage-exiftool-perl
-  version: "12.44"
-  origversion: 12.44-ok1
+    - perl-Image-ExifTool
+  visiblename: perl-Image-ExifTool
+  version: "13.18"
+  origversion: 13.18-1.oe2503
   status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
+  summary: Utility for reading and writing image meta info
+  licenses:
+    - GPL-1.0-or-later or Artistic-1.0
   categories:
-    - perl
+    - Unspecified
+  vulnerable: true
+- repo: nix_stable_24_05
+  srcname: exiftool
+  visiblename: perl5.38.2-Image-ExifTool
+  version: "12.84"
+  origversion: null
+  status: outdated
+  summary: A tool to read, write and edit EXIF meta information
+  maintainers:
+    - kiloreux@gmail.com
+    - anthony@roussel.dev
+  licenses:
+    - GPL-1.0-or-later
+    - Artistic-2.0
   vulnerable: true
 - repo: nix_stable_24_05
   srcname: perl536Packages.ImageExifTool
@@ -1855,20 +1885,6 @@
     - Artistic-2.0
   categories:
     - perl536Packages
-  vulnerable: true
-- repo: nix_stable_24_05
-  srcname: exiftool
-  visiblename: perl5.38.2-Image-ExifTool
-  version: "12.84"
-  origversion: null
-  status: outdated
-  summary: A tool to read, write and edit EXIF meta information
-  maintainers:
-    - kiloreux@gmail.com
-    - anthony@roussel.dev
-  licenses:
-    - GPL-1.0-or-later
-    - Artistic-2.0
   vulnerable: true
 - repo: nix_stable_24_11
   srcname: exiftool
@@ -1972,19 +1988,19 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: openeuler_25_03
-  srcname: perl-Image-ExifTool
+- repo: openkylin_1_0
+  subrepo: yangtze/main
+  srcname: libimage-exiftool-perl
   binnames:
-    - perl-Image-ExifTool
-  visiblename: perl-Image-ExifTool
-  version: "13.18"
-  origversion: 13.18-1.oe2503
+    - libimage-exiftool-perl
+  visiblename: libimage-exiftool-perl
+  version: "12.44"
+  origversion: 12.44-ok1
   status: outdated
-  summary: Utility for reading and writing image meta info
-  licenses:
-    - GPL-1.0-or-later or Artistic-1.0
+  maintainers:
+    - packaging@lists.openkylin.top
   categories:
-    - Unspecified
+    - perl
   vulnerable: true
 - repo: openkylin_1_0
   subrepo: yangtze-proposed/main
@@ -2099,19 +2115,24 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: slackbuilds
-  srcname: libraries/exiftool
-  visiblename: libraries/exiftool
-  version: "13.00"
-  origversion: null
+- repo: pardus_21
+  subrepo: main
+  srcname: libimage-exiftool-perl
+  binnames:
+    - libimage-exiftool-perl
+  visiblename: libimage-exiftool-perl
+  version: "12.16"
+  origversion: 12.16+dfsg-2
   status: outdated
   maintainers:
-    - lumin+slackbuilds@etherlight.link
+    - pkg-perl-maintainers@lists.alioth.debian.org
+    - gregoa@debian.org
+    - mariwan@ifi.uio.no
   categories:
-    - libraries
+    - perl
   vulnerable: true
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: libimage-exiftool-perl
   binnames:
     - libimage-exiftool-perl
@@ -2127,7 +2148,7 @@
     - perl
   vulnerable: true
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: libimage-exiftool-perl
   binnames:
     - libimage-exiftool-perl
@@ -2200,38 +2221,6 @@
   categories:
     - perl
   vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: libimage-exiftool-perl
-  binnames:
-    - libimage-exiftool-perl
-  visiblename: libimage-exiftool-perl
-  version: "12.57"
-  origversion: 12.57+dfsg-1
-  status: outdated
-  maintainers:
-    - pkg-perl-maintainers@lists.alioth.debian.org
-    - gregoa@debian.org
-    - mariwan@ifi.uio.no
-  categories:
-    - perl
-  vulnerable: true
-- repo: raspbian_stable
-  subrepo: main
-  srcname: libimage-exiftool-perl
-  binnames:
-    - libimage-exiftool-perl
-  visiblename: libimage-exiftool-perl
-  version: "13.25"
-  origversion: 13.25+dfsg-1
-  status: outdated
-  maintainers:
-    - pkg-perl-maintainers@lists.alioth.debian.org
-    - gregoa@debian.org
-    - mariwan@ifi.uio.no
-  categories:
-    - perl
-  vulnerable: true
 - repo: rosa_2019_1
   subrepo: main/release
   srcname: perl-Image-ExifTool
@@ -2248,6 +2237,47 @@
     - GPL
   categories:
     - Development/Perl
+  vulnerable: true
+- repo: slackbuilds
+  srcname: libraries/exiftool
+  visiblename: libraries/exiftool
+  version: "13.00"
+  origversion: null
+  status: outdated
+  maintainers:
+    - lumin+slackbuilds@etherlight.link
+  categories:
+    - libraries
+  vulnerable: true
+- repo: slitaz_i486
+  srcname: exiftool
+  binname: exiftool
+  visiblename: exiftool
+  version: "13.40"
+  origversion: null
+  status: outdated
+  summary: Application for reading, writing and editing meta information in a wide variety of files.
+  maintainers:
+    - gokhlayeh@slitaz.org
+  licenses:
+    - Artistic
+  categories:
+    - system-tools
+  vulnerable: true
+- repo: slitaz_x86_64
+  srcname: exiftool
+  binname: exiftool
+  visiblename: exiftool
+  version: "13.40"
+  origversion: null
+  status: outdated
+  summary: Application for reading, writing and editing meta information in a wide variety of files.
+  maintainers:
+    - gokhlayeh@slitaz.org
+  licenses:
+    - Artistic
+  categories:
+    - system-tools
   vulnerable: true
 - repo: ubuntu_14_04
   subrepo: trusty/universe
@@ -2284,22 +2314,6 @@
     - universe/perl
   vulnerable: true
 - repo: ubuntu_18_04
-  subrepo: bionic-updates/universe
-  srcname: libimage-exiftool-perl
-  binnames:
-    - libimage-exiftool-perl
-  visiblename: libimage-exiftool-perl
-  version: "10.80"
-  origversion: 10.80-1ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - gregoa@debian.org
-    - mariwan@ifi.uio.no
-  categories:
-    - universe/perl
-  vulnerable: true
-- repo: ubuntu_18_04
   subrepo: bionic/universe
   srcname: libimage-exiftool-perl
   binnames:
@@ -2310,6 +2324,22 @@
   status: outdated
   maintainers:
     - pkg-perl-maintainers@lists.alioth.debian.org
+    - gregoa@debian.org
+    - mariwan@ifi.uio.no
+  categories:
+    - universe/perl
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic-updates/universe
+  srcname: libimage-exiftool-perl
+  binnames:
+    - libimage-exiftool-perl
+  visiblename: libimage-exiftool-perl
+  version: "10.80"
+  origversion: 10.80-1ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - gregoa@debian.org
     - mariwan@ifi.uio.no
   categories:
