@@ -31,8 +31,8 @@ Overall score: **2.5 / 10**
 Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (-1/10) — No tokens found
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -42,26 +42,26 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,338 · **Forks**: 508 · **Open issues**: 399 · **Contributors**: 3
+- **Stars**: 5,345 · **Forks**: 508 · **Open issues**: 399 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 1 · **Closed issues**: 380 · **Open issues**: 19 · **Commits**: 428
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 2 · **Closed issues**: 382 · **Open issues**: 17 · **Commits**: 428
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 10 | 2 | 3 |
-| last60d | 2026-10-02 | 0 | 0 | 0 | 17 | 3 | 5 |
-| 90d | 2026-09-02 | 0 | 0 | 0 | 20 | 6 | 5 |
-| last180d | 2026-06-04 | 0 | 0 | 0 | 35 | 12 | 5 |
-| 360d | 2025-12-06 | 0 | 1 | 1 | 79 | 13 | 25 |
-| last720d | 2024-12-11 | 0 | 1 | 1 | 133 | 14 | 63 |
+| 30d | 2026-11-02 | 0 | 0 | 1 | 11 | 1 | 3 |
+| last60d | 2026-10-03 | 0 | 0 | 1 | 18 | 2 | 5 |
+| 90d | 2026-09-03 | 0 | 0 | 1 | 21 | 4 | 5 |
+| last180d | 2026-06-05 | 0 | 0 | 1 | 37 | 10 | 5 |
+| 360d | 2025-12-07 | 0 | 1 | 2 | 80 | 11 | 25 |
+| last720d | 2024-12-12 | 0 | 1 | 2 | 135 | 12 | 62 |
 
 ## Distribution status
 
-Reported by **178** distros on [repology.org](https://repology.org/project/exiftool). **13** are ✅ on the latest upstream release, **140** are ⚠️ on an older version.
+Reported by **180** distros on [repology.org](https://repology.org/project/exiftool). **13** are ✅ on the latest upstream release, **142** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -87,4 +87,4 @@ Install metadata for exiftool lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T13:05:44Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T19:14:15Z._

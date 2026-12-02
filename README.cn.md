@@ -31,8 +31,8 @@ x install exiftool
 评分最低的几项:
 
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (-1/10) — No tokens found
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## 源代码
 
@@ -42,26 +42,26 @@ x install exiftool
 
 ## 流行度
 
-- **Star**: 5,338 · **Fork**: 508 · **开放 issue**: 399 · **贡献者**: 3
+- **Star**: 5,345 · **Fork**: 508 · **开放 issue**: 399 · **贡献者**: 3
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 1 · **开放 PR**: 1 · **已关闭 issue**: 380 · **开放 issue**: 19 · **提交数**: 428
+- **发布数**: 0 · **已合并 PR**: 1 · **开放 PR**: 2 · **已关闭 issue**: 382 · **开放 issue**: 17 · **提交数**: 428
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 10 | 2 | 3 |
-| last60d | 2026-10-02 | 0 | 0 | 0 | 17 | 3 | 5 |
-| 90d | 2026-09-02 | 0 | 0 | 0 | 20 | 6 | 5 |
-| last180d | 2026-06-04 | 0 | 0 | 0 | 35 | 12 | 5 |
-| 360d | 2025-12-06 | 0 | 1 | 1 | 79 | 13 | 25 |
-| last720d | 2024-12-11 | 0 | 1 | 1 | 133 | 14 | 63 |
+| 30d | 2026-11-02 | 0 | 0 | 1 | 11 | 1 | 3 |
+| last60d | 2026-10-03 | 0 | 0 | 1 | 18 | 2 | 5 |
+| 90d | 2026-09-03 | 0 | 0 | 1 | 21 | 4 | 5 |
+| last180d | 2026-06-05 | 0 | 0 | 1 | 37 | 10 | 5 |
+| 360d | 2025-12-07 | 0 | 1 | 2 | 80 | 11 | 25 |
+| last720d | 2024-12-12 | 0 | 1 | 2 | 135 | 12 | 62 |
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/exiftool) 上共有 **178** 个发行版报告此项目。**13** 个 ✅ 已是最新上游版本，**140** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/exiftool) 上共有 **180** 个发行版报告此项目。**13** 个 ✅ 已是最新上游版本，**142** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
@@ -87,4 +87,4 @@ exiftool 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T13:05:45Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T19:14:15Z._
