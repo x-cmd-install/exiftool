@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,350 · **Forks**: 508 · **Open issues**: 399 · **Contributors**: 3
+- **Stars**: 5,353 · **Forks**: 508 · **Open issues**: 399 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -52,31 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 0 | 0 | 11 | 1 | 4 |
-| last60d | 2026-10-04 | 0 | 0 | 0 | 18 | 2 | 6 |
-| 90d | 2026-09-04 | 0 | 0 | 0 | 21 | 4 | 6 |
-| last180d | 2026-06-06 | 0 | 0 | 0 | 37 | 10 | 6 |
-| 360d | 2025-12-08 | 0 | 1 | 1 | 80 | 11 | 26 |
-| last720d | 2024-12-13 | 0 | 1 | 1 | 135 | 12 | 63 |
-
-## Distribution status
-
-Reported by **176** distros on [repology.org](https://repology.org/project/exiftool). **2** are ✅ on the latest upstream release, **149** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `13.55` | ⚠️ outdated |
-| Debian 14 | `13.55` | ⚠️ outdated |
-| Debian 13 | `13.25` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `13.50` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `12.76` | ⚠️ outdated |
-| Arch | `13.55` | ⚠️ outdated |
-| Homebrew | `13.55` | ⚠️ outdated |
-| Fedora rawhide | `13.55` | ⚠️ outdated |
-| Nix unstable | `13.60` | ⚠️ outdated |
-| Void | `13.64` | ⚠️ outdated |
-| Alpine edge | `13.55` | ⚠️ outdated |
-| openSUSE Tumbleweed | `13.64` | ⚠️ outdated |
+| 30d | 2026-11-04 | 0 | 0 | 0 | 11 | 1 | 4 |
+| last60d | 2026-10-05 | 0 | 0 | 0 | 18 | 2 | 6 |
+| 90d | 2026-09-05 | 0 | 0 | 0 | 21 | 4 | 6 |
+| last180d | 2026-06-07 | 0 | 0 | 0 | 37 | 9 | 6 |
+| 360d | 2025-12-09 | 0 | 1 | 1 | 80 | 11 | 26 |
+| last720d | 2024-12-14 | 0 | 1 | 1 | 135 | 12 | 63 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for exiftool lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T22:52:13Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T12:05:08Z._
