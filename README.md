@@ -14,12 +14,12 @@ x install exiftool
 
 ## Code insight
 
-Total: **606,945** lines of code across **444** files in the top 5 languages.
+Total: **607,941** lines of code across **443** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Perl | 320,730 | 25,950 | 9,731 | 246 |
-| Html | 285,136 | 270 | 3,901 | 188 |
+| Perl | 320,980 | 25,966 | 9,722 | 245 |
+| Html | 285,882 | 270 | 3,908 | 188 |
 | Svg | 671 | 51 | 0 | 7 |
 | Xml | 123 | 0 | 1 | 2 |
 | RPMSpecfile | 112 | 0 | 11 | 1 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,359 · **Forks**: 510 · **Open issues**: 399 · **Contributors**: 3
+- **Stars**: 5,367 · **Forks**: 509 · **Open issues**: 402 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 1 · **Closed issues**: 388 · **Open issues**: 11 · **Commits**: 429
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 1 · **Closed issues**: 391 · **Open issues**: 11 · **Commits**: 430
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 8 | 1 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 18 | 2 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 0 | 21 | 4 | 0 |
-| last180d | 2026-06-09 | 0 | 0 | 0 | 41 | 5 | 0 |
-| 360d | 2025-12-11 | 0 | 0 | 1 | 83 | 5 | 0 |
-| last720d | 2024-12-16 | 0 | 1 | 1 | 141 | 6 | 62 |
+| 30d | 2026-11-07 | 0 | 0 | 0 | 11 | 1 | 3 |
+| last60d | 2026-10-08 | 0 | 0 | 0 | 21 | 2 | 7 |
+| 90d | 2026-09-08 | 0 | 0 | 0 | 24 | 4 | 7 |
+| last180d | 2026-06-10 | 0 | 0 | 0 | 44 | 5 | 7 |
+| 360d | 2025-12-12 | 0 | 0 | 1 | 84 | 5 | 25 |
+| last720d | 2024-12-17 | 0 | 1 | 1 | 144 | 6 | 63 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for exiftool lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T04:53:44Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T05:14:46Z._
