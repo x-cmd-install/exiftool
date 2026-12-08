@@ -42,7 +42,7 @@ x install exiftool
 
 ## 流行度
 
-- **Star**: 5,367 · **Fork**: 509 · **开放 issue**: 402 · **贡献者**: 3
+- **Star**: 5,373 · **Fork**: 510 · **开放 issue**: 402 · **贡献者**: 3
 
 ## 累计统计
 
@@ -52,12 +52,31 @@ x install exiftool
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 0 | 0 | 11 | 1 | 3 |
-| last60d | 2026-10-08 | 0 | 0 | 0 | 21 | 2 | 7 |
-| 90d | 2026-09-08 | 0 | 0 | 0 | 24 | 4 | 7 |
-| last180d | 2026-06-10 | 0 | 0 | 0 | 44 | 5 | 7 |
-| 360d | 2025-12-12 | 0 | 0 | 1 | 84 | 5 | 25 |
-| last720d | 2024-12-17 | 0 | 1 | 1 | 144 | 6 | 63 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 11 | 1 | 3 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 21 | 2 | 7 |
+| 90d | 2026-09-09 | 0 | 0 | 0 | 24 | 4 | 7 |
+| last180d | 2026-06-11 | 0 | 0 | 0 | 44 | 5 | 7 |
+| 360d | 2025-12-13 | 0 | 0 | 1 | 83 | 5 | 25 |
+| last720d | 2024-12-18 | 0 | 1 | 1 | 144 | 6 | 62 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/exiftool) 上共有 **192** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**146** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `13.66` | ✅ latest |
+| Debian 14 | `13.55` | ⚠️ outdated |
+| Debian 13 | `13.25` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `13.50` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `12.76` | ⚠️ outdated |
+| Arch | `13.65` | ⚠️ outdated |
+| Homebrew | `13.66` | ✅ latest |
+| Fedora rawhide | `13.55` | ⚠️ outdated |
+| Nix unstable | `13.60` | ⚠️ outdated |
+| Void | `13.65` | ⚠️ outdated |
+| Alpine edge | `13.65` | ⚠️ outdated |
+| openSUSE Tumbleweed | `13.64` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -68,4 +87,4 @@ exiftool 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261207.yml` · 2026-12-07T05:14:47Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T09:02:55Z._
