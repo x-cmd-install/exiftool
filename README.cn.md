@@ -42,22 +42,41 @@ x install exiftool
 
 ## 流行度
 
-- **Star**: 5,376 · **Fork**: 510 · **开放 issue**: 403 · **贡献者**: 3
+- **Star**: 5,386 · **Fork**: 512 · **开放 issue**: 403 · **贡献者**: 3
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 1 · **开放 PR**: 1 · **已关闭 issue**: 391 · **开放 issue**: 12 · **提交数**: 431
+- **发布数**: 0 · **已合并 PR**: 1 · **开放 PR**: 2 · **已关闭 issue**: 393 · **开放 issue**: 10 · **提交数**: 431
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 10 | 2 | 4 |
-| last60d | 2026-10-10 | 0 | 0 | 0 | 21 | 3 | 8 |
-| 90d | 2026-09-10 | 0 | 0 | 0 | 24 | 5 | 8 |
-| last180d | 2026-06-12 | 0 | 0 | 0 | 44 | 6 | 8 |
-| 360d | 2025-12-14 | 0 | 0 | 1 | 83 | 6 | 26 |
-| last720d | 2024-12-19 | 0 | 1 | 1 | 144 | 7 | 63 |
+| 30d | 2026-11-10 | 0 | 0 | 1 | 12 | 0 | 4 |
+| last60d | 2026-10-11 | 0 | 0 | 1 | 23 | 1 | 8 |
+| 90d | 2026-09-11 | 0 | 0 | 1 | 26 | 3 | 8 |
+| last180d | 2026-06-13 | 0 | 0 | 1 | 46 | 4 | 8 |
+| 360d | 2025-12-15 | 0 | 0 | 2 | 85 | 4 | 26 |
+| last720d | 2024-12-20 | 0 | 1 | 2 | 146 | 5 | 63 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/exiftool) 上共有 **192** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**152** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `13.66` | ⚠️ outdated |
+| Debian 14 | `13.55` | ⚠️ outdated |
+| Debian 13 | `13.25` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `13.50` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `12.76` | ⚠️ outdated |
+| Arch | `13.65` | ⚠️ outdated |
+| Homebrew | `13.66` | ⚠️ outdated |
+| Fedora rawhide | `13.66` | ⚠️ outdated |
+| Nix unstable | `13.60` | ⚠️ outdated |
+| Void | `13.66` | ⚠️ outdated |
+| Alpine edge | `13.66` | ⚠️ outdated |
+| openSUSE Tumbleweed | `13.64` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -68,4 +87,4 @@ exiftool 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T08:37:53Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T12:05:16Z._
