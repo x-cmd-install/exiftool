@@ -14,12 +14,12 @@ x install exiftool
 
 ## 代码洞察
 
-合计: **608,384** 行代码（覆盖前 5 种语言、共 **444** 个文件）。
+合计: **609,657** 行代码（覆盖前 5 种语言、共 **446** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Perl | 321,335 | 25,934 | 9,727 | 246 |
-| Html | 285,970 | 270 | 3,915 | 188 |
+| Perl | 322,051 | 26,101 | 9,758 | 247 |
+| Html | 286,527 | 271 | 3,924 | 189 |
 | Svg | 671 | 51 | 0 | 7 |
 | Xml | 123 | 0 | 1 | 2 |
 | RPMSpecfile | 112 | 0 | 11 | 1 |
@@ -42,40 +42,40 @@ x install exiftool
 
 ## 流行度
 
-- **Star**: 5,406 · **Fork**: 518 · **开放 issue**: 411 · **贡献者**: 3
+- **Star**: 5,417 · **Fork**: 519 · **开放 issue**: 412 · **贡献者**: 3
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 1 · **开放 PR**: 1 · **已关闭 issue**: 401 · **开放 issue**: 10 · **提交数**: 433
+- **发布数**: 0 · **已合并 PR**: 1 · **开放 PR**: 1 · **已关闭 issue**: 402 · **开放 issue**: 10 · **提交数**: 434
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 17 | 1 | 5 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 30 | 1 | 10 |
-| 90d | 2026-09-15 | 0 | 0 | 0 | 34 | 3 | 10 |
-| last180d | 2026-06-17 | 0 | 0 | 0 | 52 | 4 | 10 |
-| 360d | 2025-12-19 | 0 | 0 | 1 | 93 | 4 | 28 |
-| last720d | 2024-12-24 | 0 | 1 | 1 | 154 | 5 | 64 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 17 | 1 | 6 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 31 | 1 | 11 |
+| 90d | 2026-09-16 | 0 | 0 | 0 | 35 | 3 | 11 |
+| last180d | 2026-06-18 | 0 | 0 | 0 | 53 | 4 | 11 |
+| 360d | 2025-12-20 | 0 | 0 | 1 | 94 | 4 | 29 |
+| last720d | 2024-12-25 | 0 | 1 | 1 | 154 | 5 | 65 |
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/exiftool) 上共有 **195** 个发行版报告此项目。**27** 个 ✅ 已是最新上游版本，**133** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/exiftool) 上共有 **196** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**159** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
-| Debian unstable | `13.68` | ✅ latest |
+| Debian unstable | `13.68` | ⚠️ outdated |
 | Debian 14 | `13.55` | ⚠️ outdated |
 | Debian 13 | `13.25` | ⚠️ outdated |
 | Ubuntu 26.04 LTS | `13.50` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `12.76` | ⚠️ outdated |
-| Arch | `13.68` | ✅ latest |
-| Homebrew | `13.68` | ✅ latest |
-| Fedora rawhide | `13.68` | ✅ latest |
+| Arch | `13.68` | ⚠️ outdated |
+| Homebrew | `13.68` | ⚠️ outdated |
+| Fedora rawhide | `13.68` | ⚠️ outdated |
 | Nix unstable | `13.60` | ⚠️ outdated |
-| Void | `13.68` | ✅ latest |
-| Alpine edge | `13.68` | ✅ latest |
+| Void | `13.68` | ⚠️ outdated |
+| Alpine edge | `13.68` | ⚠️ outdated |
 | openSUSE Tumbleweed | `13.64` | ⚠️ outdated |
 
 ## 改进这些数据
@@ -87,4 +87,4 @@ exiftool 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T11:36:41Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T17:41:34Z._
