@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,444 · **Forks**: 522 · **Open issues**: 415 · **Contributors**: 3
+- **Stars**: 5,447 · **Forks**: 522 · **Open issues**: 416 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 2 · **Closed issues**: 403 · **Open issues**: 12 · **Commits**: 434
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 2 · **Closed issues**: 403 · **Open issues**: 13 · **Commits**: 434
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 1 | 17 | 3 | 6 |
-| last60d | 2026-10-20 | 0 | 0 | 1 | 32 | 3 | 11 |
-| 90d | 2026-09-20 | 0 | 0 | 1 | 35 | 4 | 11 |
-| last180d | 2026-06-22 | 0 | 0 | 1 | 52 | 6 | 11 |
-| 360d | 2025-12-24 | 0 | 0 | 2 | 93 | 6 | 29 |
-| last720d | 2024-12-29 | 0 | 1 | 2 | 155 | 7 | 65 |
+| 30d | 2026-11-20 | 0 | 0 | 1 | 17 | 4 | 6 |
+| last60d | 2026-10-21 | 0 | 0 | 1 | 32 | 4 | 11 |
+| 90d | 2026-09-21 | 0 | 0 | 1 | 35 | 5 | 11 |
+| last180d | 2026-06-23 | 0 | 0 | 1 | 51 | 7 | 11 |
+| 360d | 2025-12-25 | 0 | 0 | 2 | 93 | 7 | 28 |
+| last720d | 2024-12-30 | 0 | 1 | 2 | 155 | 8 | 65 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for exiftool lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T03:07:54Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T02:52:07Z._
