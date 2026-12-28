@@ -42,26 +42,26 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,486 · **Forks**: 527 · **Open issues**: 422 · **Contributors**: 3
+- **Stars**: 5,491 · **Forks**: 528 · **Open issues**: 423 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 1 · **Closed issues**: 411 · **Open issues**: 11 · **Commits**: 436
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 1 · **Closed issues**: 411 · **Open issues**: 12 · **Commits**: 436
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 23 | 2 | 8 |
-| last60d | 2026-10-28 | 0 | 0 | 0 | 38 | 2 | 13 |
-| 90d | 2026-09-28 | 0 | 0 | 0 | 42 | 3 | 13 |
-| last180d | 2026-06-30 | 0 | 0 | 0 | 57 | 4 | 13 |
-| 360d | 2026-01-01 | 0 | 0 | 1 | 97 | 5 | 30 |
-| last720d | 2025-01-06 | 0 | 1 | 1 | 162 | 6 | 66 |
+| 30d | 2026-11-28 | 0 | 0 | 0 | 22 | 3 | 7 |
+| last60d | 2026-10-29 | 0 | 0 | 0 | 36 | 3 | 12 |
+| 90d | 2026-09-29 | 0 | 0 | 0 | 42 | 4 | 13 |
+| last180d | 2026-07-01 | 0 | 0 | 0 | 56 | 5 | 13 |
+| 360d | 2026-01-02 | 0 | 0 | 1 | 97 | 6 | 30 |
+| last720d | 2025-01-07 | 0 | 1 | 1 | 162 | 7 | 66 |
 
 ## Distribution status
 
-Reported by **197** distros on [repology.org](https://repology.org/project/exiftool). **8** are ✅ on the latest upstream release, **152** are ⚠️ on an older version.
+Reported by **196** distros on [repology.org](https://repology.org/project/exiftool). **8** are ✅ on the latest upstream release, **151** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -71,7 +71,7 @@ Reported by **197** distros on [repology.org](https://repology.org/project/exift
 | Ubuntu 26.04 LTS | `13.50` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `12.76` | ⚠️ outdated |
 | Arch | `13.68` | ⚠️ outdated |
-| Homebrew | `13.68` | ⚠️ outdated |
+| Homebrew | `HEAD` | 🔄 rolling |
 | Fedora rawhide | `13.68` | ⚠️ outdated |
 | Nix unstable | `13.69` | ⚠️ outdated |
 | Void | `13.68` | ⚠️ outdated |
@@ -87,4 +87,4 @@ Install metadata for exiftool lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T03:27:36Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T03:54:59Z._

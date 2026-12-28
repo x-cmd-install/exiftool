@@ -42,26 +42,26 @@ x install exiftool
 
 ## 流行度
 
-- **Star**: 5,486 · **Fork**: 527 · **开放 issue**: 422 · **贡献者**: 3
+- **Star**: 5,491 · **Fork**: 528 · **开放 issue**: 423 · **贡献者**: 3
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 1 · **开放 PR**: 1 · **已关闭 issue**: 411 · **开放 issue**: 11 · **提交数**: 436
+- **发布数**: 0 · **已合并 PR**: 1 · **开放 PR**: 1 · **已关闭 issue**: 411 · **开放 issue**: 12 · **提交数**: 436
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 23 | 2 | 8 |
-| last60d | 2026-10-28 | 0 | 0 | 0 | 38 | 2 | 13 |
-| 90d | 2026-09-28 | 0 | 0 | 0 | 42 | 3 | 13 |
-| last180d | 2026-06-30 | 0 | 0 | 0 | 57 | 4 | 13 |
-| 360d | 2026-01-01 | 0 | 0 | 1 | 97 | 5 | 30 |
-| last720d | 2025-01-06 | 0 | 1 | 1 | 162 | 6 | 66 |
+| 30d | 2026-11-28 | 0 | 0 | 0 | 22 | 3 | 7 |
+| last60d | 2026-10-29 | 0 | 0 | 0 | 36 | 3 | 12 |
+| 90d | 2026-09-29 | 0 | 0 | 0 | 42 | 4 | 13 |
+| last180d | 2026-07-01 | 0 | 0 | 0 | 56 | 5 | 13 |
+| 360d | 2026-01-02 | 0 | 0 | 1 | 97 | 6 | 30 |
+| last720d | 2025-01-07 | 0 | 1 | 1 | 162 | 7 | 66 |
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/exiftool) 上共有 **197** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**152** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/exiftool) 上共有 **196** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**151** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
@@ -71,7 +71,7 @@ x install exiftool
 | Ubuntu 26.04 LTS | `13.50` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `12.76` | ⚠️ outdated |
 | Arch | `13.68` | ⚠️ outdated |
-| Homebrew | `13.68` | ⚠️ outdated |
+| Homebrew | `HEAD` | 🔄 rolling |
 | Fedora rawhide | `13.68` | ⚠️ outdated |
 | Nix unstable | `13.69` | ⚠️ outdated |
 | Void | `13.68` | ⚠️ outdated |
@@ -87,4 +87,4 @@ exiftool 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T03:27:37Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T03:55:00Z._
