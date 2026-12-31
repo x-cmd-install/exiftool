@@ -14,12 +14,12 @@ x install exiftool
 
 ## Code insight
 
-Total: **610,856** lines of code across **448** files in the top 5 languages.
+Total: **614,114** lines of code across **448** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Perl | 322,795 | 26,247 | 9,800 | 248 |
-| Html | 286,982 | 272 | 3,676 | 190 |
+| Perl | 324,014 | 26,309 | 9,827 | 248 |
+| Html | 289,021 | 272 | 3,693 | 190 |
 | Svg | 671 | 51 | 0 | 7 |
 | Xml | 123 | 0 | 1 | 2 |
 | RPMSpecfile | 112 | 0 | 11 | 1 |
@@ -42,22 +42,41 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,498 · **Forks**: 528 · **Open issues**: 425 · **Contributors**: 3
+- **Stars**: 5,506 · **Forks**: 527 · **Open issues**: 425 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 1 · **Closed issues**: 413 · **Open issues**: 12 · **Commits**: 436
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 1 · **Closed issues**: 416 · **Open issues**: 9 · **Commits**: 437
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 23 | 3 | 7 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 36 | 3 | 12 |
-| 90d | 2026-10-01 | 0 | 0 | 0 | 42 | 4 | 13 |
-| last180d | 2026-07-03 | 0 | 0 | 0 | 58 | 5 | 13 |
-| 360d | 2026-01-04 | 0 | 0 | 0 | 99 | 6 | 30 |
-| last720d | 2025-01-09 | 0 | 1 | 1 | 164 | 7 | 66 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 26 | 0 | 8 |
+| last60d | 2026-11-01 | 0 | 0 | 0 | 38 | 0 | 13 |
+| 90d | 2026-10-02 | 0 | 0 | 0 | 45 | 1 | 14 |
+| last180d | 2026-07-04 | 0 | 0 | 0 | 61 | 2 | 14 |
+| 360d | 2026-01-05 | 0 | 0 | 0 | 102 | 3 | 31 |
+| last720d | 2025-01-10 | 0 | 1 | 1 | 167 | 4 | 67 |
+
+## Distribution status
+
+Reported by **196** distros on [repology.org](https://repology.org/project/exiftool). **4** are ✅ on the latest upstream release, **155** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `13.68` | ⚠️ outdated |
+| Debian 14 | `13.55` | ⚠️ outdated |
+| Debian 13 | `13.25` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `13.50` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `12.76` | ⚠️ outdated |
+| Arch | `13.68` | ⚠️ outdated |
+| Homebrew | `13.68` | ⚠️ outdated |
+| Fedora rawhide | `13.68` | ⚠️ outdated |
+| Nix unstable | `13.69` | ⚠️ outdated |
+| Void | `13.68` | ⚠️ outdated |
+| Alpine edge | `13.68` | ⚠️ outdated |
+| openSUSE Tumbleweed | `13.64` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -68,4 +87,4 @@ Install metadata for exiftool lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T04:10:53Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T04:21:36Z._
