@@ -42,26 +42,26 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,506 · **Forks**: 527 · **Open issues**: 425 · **Contributors**: 3
+- **Stars**: 5,509 · **Forks**: 528 · **Open issues**: 426 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 1 · **Closed issues**: 416 · **Open issues**: 9 · **Commits**: 437
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 1 · **Closed issues**: 416 · **Open issues**: 10 · **Commits**: 437
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 26 | 0 | 8 |
-| last60d | 2026-11-01 | 0 | 0 | 0 | 38 | 0 | 13 |
-| 90d | 2026-10-02 | 0 | 0 | 0 | 45 | 1 | 14 |
-| last180d | 2026-07-04 | 0 | 0 | 0 | 61 | 2 | 14 |
-| 360d | 2026-01-05 | 0 | 0 | 0 | 102 | 3 | 31 |
-| last720d | 2025-01-10 | 0 | 1 | 1 | 167 | 4 | 67 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 26 | 1 | 8 |
+| last60d | 2026-11-02 | 0 | 0 | 0 | 38 | 1 | 13 |
+| 90d | 2026-10-03 | 0 | 0 | 0 | 45 | 2 | 14 |
+| last180d | 2026-07-05 | 0 | 0 | 0 | 61 | 3 | 14 |
+| 360d | 2026-01-06 | 0 | 0 | 0 | 102 | 4 | 31 |
+| last720d | 2025-01-11 | 0 | 1 | 1 | 167 | 5 | 67 |
 
 ## Distribution status
 
-Reported by **196** distros on [repology.org](https://repology.org/project/exiftool). **4** are ✅ on the latest upstream release, **155** are ⚠️ on an older version.
+Reported by **197** distros on [repology.org](https://repology.org/project/exiftool). **7** are ✅ on the latest upstream release, **153** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -87,4 +87,4 @@ Install metadata for exiftool lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T04:21:36Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T04:39:59Z._
